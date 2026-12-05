@@ -9,8 +9,8 @@ points at an OpenAI-compatible endpoint served by [LM Studio](https://lmstudio.a
 hardware — which is the only version of this that a finance or HR department can actually
 approve.
 
-Built by [Roman Zalevsky](https://linkedin.com/in/roman-zalevsky) — fifteen years of ERP
-process automation, now applied with low-code tooling and language models.
+Built by [Roman Zalevsky](https://linkedin.com/in/roman-zalevsky) — fifteen years in IT, about four of
+them on 1C ERP process automation, now applied with low-code tooling and language models.
 
 | # | Scenario | Status |
 |---|---|---|
